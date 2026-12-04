@@ -1,0 +1,3 @@
+# TEMPORARY takedown: keep the homepage out of the deploy so / returns 404.
+# Delete this file to bring the homepage back.
+/index.html
